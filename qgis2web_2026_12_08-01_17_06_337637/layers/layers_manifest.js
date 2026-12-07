@@ -1,0 +1,1 @@
+window.OGIS_LAYER_MANIFEST = {"version":1,"generator":"qgis2web","mapFormat":"leaflet","projectTitle":"project","nextPermalink":2,"layers":[{"qgisId":"Jakarta_Pusat_d13bfaf9_5707_4fc7_8706_5e1d2c380c5f","permalink":"001","dataHash":"sha256:88558420c4f1b6d981b79aed9c873f50a99bbe14aa1105e9e7366ba854055b55","pbfHash":null,"pbfOptions":null,"outputKey":"Jakarta_Pusat_1"}]};
